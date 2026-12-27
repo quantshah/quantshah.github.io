@@ -13,7 +13,7 @@ I make large neural networks run fast on small hardware. My work spans quantizat
 - **Embedl platform**: driving the design of Embedl's platform for benchmarking, optimizing, and deploying models to edge hardware — from experiment tracking to the model registry and device execution.
 - **Product owner of [embedl-deploy](https://github.com/embedl/embedl-deploy)**: a Python toolkit that enforces hardware and compiler constraints directly in PyTorch, so models deploy on edge devices with predictable performance and accuracy. I drive its design and work with chip vendors (Axelera, Lattice, AMD) to enable fast deployment.
 - **Inference optimization research**: quantization, pruning, and neural architecture search for large neural networks, including full-integer (INT8) quantization of vision-language models such as Qwen 2.5 VL 7B so they can run on NPUs.
-- **Customer projects**: deploying optimized models with companies like [SAAB](https://www.embedl.com/case-study-accelerating-drone-based-object-detection) (2.26× faster drone-based object detection), [Kodiak](https://kodiak.ai/), and BMW (LLMs on older-generation NPUs such as Samsung Exynos).
+- **Customer projects**: deploying optimized models with companies like [SAAB](https://www.embedl.com/case-study-accelerating-drone-based-object-detection), [Kodiak](https://kodiak.ai/), and BMW (LLMs on older-generation NPUs such as Samsung Exynos).
 
 ## Research
 
